@@ -1,0 +1,19 @@
+# upstream checkouts, your dumps, and everything generated from your game: never commit any of it
+/ACNLRecomp/
+/upstream/
+/own/
+/build-ios/
+/build-sim/
+/device/
+/*.app/
+/*.o
+/*.log
+/host-link-*.json
+*.cci
+*.3ds
+*.cia
+*.cxi
+*.dat
+*.ipa
+*.mobileprovision
+__pycache__/
